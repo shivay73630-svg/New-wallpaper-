@@ -1,0 +1,15 @@
+name: video_wallpaper_app
+description: Video Wallpaper Set Karne Wala App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_wallpaper_plus: ^1.1.1
+
+flutter:
+  uses-material-design: true
